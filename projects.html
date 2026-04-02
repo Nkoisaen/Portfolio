@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Projects by Nkoisaen Jeremiah — record keeping system, Python code, and personality." />
+  <title>Projects | Nkoisaen Jeremiah</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="nav-wrap">
+      <a href="index.html" class="logo">NJ<span>/</span></a>
+      <ul class="nav-list" id="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html" class="active">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <button class="burger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <div class="page-banner slim-banner">
+    <div class="banner-number" aria-hidden="true">03</div>
+    <div class="banner-text">
+      <p class="banner-label">// PROJECTS &amp; PERSONALITY</p>
+      <h1 class="banner-title">What I<br /><span class="accent-text">Build &amp; Love</span></h1>
+    </div>
+  </div>
+
+  <main class="page-main">
+
+    <!-- Projects -->
+    <section class="block">
+      <div class="block-tag">01 &mdash; PROJECTS</div>
+      <h2 class="block-title">What I&rsquo;ve Built</h2>
+
+      <div class="proj-grid">
+
+        <!-- Project 1 -->
+        <article class="proj-card highlight-card">
+          <div class="proj-index">01</div>
+          <h3>Record Keeping System</h3>
+          <p class="proj-caption">Automating calculations for cleaner, faster data management.</p>
+          <p><strong>Problem Solved:</strong> Manual record keeping was slow and error-prone. This system automates calculations, improves accuracy, and presents information in a clean, easy-to-read table format.</p>
+          <p><strong>Outcome:</strong> Improved accuracy and speed of marking. Made data easier to manage and present. Developed stronger skills in Excel formulas through this project.</p>
+          <div class="proj-tags">
+            <span>Microsoft Excel</span>
+            <span>Mathematical Formulas</span>
+            <span>Data Management</span>
+          </div>
+          <a href="mailto:nkoisaenjeremiah@gmail.com?subject=Record Keeping System" class="proj-link">Request File &rarr;</a>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="proj-card">
+          <div class="proj-index">02</div>
+          <h3>Python Student Record System</h3>
+          <p class="proj-caption">A command-line system for storing and displaying student records.</p>
+          <p>Built a Python-based record system using dictionaries and lists. Demonstrates understanding of functions, data structures, and program flow control.</p>
+          <div class="code-box">
+            <div class="code-header"><span class="code-dot r"></span><span class="code-dot y"></span><span class="code-dot g"></span><span class="code-lang">Python</span></div>
+<pre><code># Student Record System
+students = []
+
+def add_student(name, reg_no):
+    record = {"Name": name, "Reg_No": reg_no}
+    students.append(record)
+    return "Record added!"
+
+def display_students():
+    for s in students:
+        print(s["Name"], "-", s["Reg_No"])
+</code></pre>
+          </div>
+          <div class="proj-tags">
+            <span>Python</span><span>Data Structures</span><span>Functions</span>
+          </div>
+          <a href="https://github.com/felaminewambui-cmd" target="_blank" rel="noopener noreferrer" class="proj-link">View on GitHub &rarr;</a>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="proj-card">
+          <div class="proj-index">03</div>
+          <h3>Personal Portfolio Website</h3>
+          <p>A fully responsive multi-page portfolio website built from scratch using HTML5 and CSS3, fulfilling the ICS 2215 Combined Lab requirements with semantic structure and responsive breakpoints.</p>
+          <div class="proj-tags">
+            <span>HTML5</span><span>CSS3</span><span>Responsive Design</span>
+          </div>
+          <a href="index.html" class="proj-link">View Site &rarr;</a>
+        </article>
+
+      </div>
+
+      <!-- Links -->
+      <div class="links-row">
+        <h3 class="sub-label">Useful Links</h3>
+        <div class="link-pills">
+          <a href="https://github.com/felaminewambui-cmd" target="_blank" rel="noopener noreferrer" class="link-pill">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+            GitHub Profile
+          </a>
+          <a href="https://youtu.be/PD-Cc5XpY5w?si=V3xtxQtCI1Ye_DU2" target="_blank" rel="noopener noreferrer" class="link-pill">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M23.495 6.205a3.007 3.007 0 0 0-2.088-2.088c-1.87-.501-9.396-.501-9.396-.501s-7.507-.01-9.396.501A3.007 3.007 0 0 0 .527 6.205a31.247 31.247 0 0 0-.522 5.805 31.247 31.247 0 0 0 .522 5.783 3.007 3.007 0 0 0 2.088 2.088c1.868.502 9.396.502 9.396.502s7.506 0 9.396-.502a3.007 3.007 0 0 0 2.088-2.088 31.247 31.247 0 0 0 .5-5.783 31.247 31.247 0 0 0-.5-5.805zM9.609 15.601V8.408l6.264 3.602z"/></svg>
+            YouTube Tutorial
+          </a>
+          <a href="https://open.spotify.com/playlist/16uPPZiJLX6RUsBxUBa7pk" target="_blank" rel="noopener noreferrer" class="link-pill">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg>
+            Favourite Playlist
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Music & Movies -->
+    <section class="block alt-block">
+      <div class="block-tag">02 &mdash; PERSONALITY</div>
+      <h2 class="block-title">Music &amp; Entertainment</h2>
+
+      <div class="pers-grid">
+
+        <div class="pers-card">
+          <h3 class="sub-label">🎵 Music &amp; Hobbies</h3>
+          <h4 class="mini-head">My Hobbies &amp; Interests</h4>
+          <ul class="hobby-list">
+            <li><span class="hob-icon">💻</span>Coding</li>
+            <li><span class="hob-icon">📚</span>Reading novels</li>
+            <li><span class="hob-icon">✈️</span>Travelling</li>
+            <li><span class="hob-icon">🎬</span>Watching movies</li>
+            <li><span class="hob-icon">🤾</span>Playing handball</li>
+            <li><span class="hob-icon">🎮</span>Gaming</li>
+          </ul>
+        </div>
+
+        <div class="pers-card">
+          <h3 class="sub-label">🎬 Favourite Movies &amp; Series</h3>
+          <div class="movie-rows">
+            <div class="m-row header">
+              <span>Title</span><span>Genre</span><span>Why I Love It</span>
+            </div>
+            <div class="m-row">
+              <span>Money Heist</span><span>Crime / Thriller</span><span>Love the suspense</span>
+            </div>
+            <div class="m-row">
+              <span>Wednesday</span><span>Mystery</span><span>Unique characters</span>
+            </div>
+            <div class="m-row">
+              <span>Madea&rsquo;s Big Happy Family</span><span>Comedy</span><span>Extremely funny, real family issues</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Fun Facts -->
+    <section class="block">
+      <div class="block-tag">03 &mdash; FUN FACTS</div>
+      <h2 class="block-title">The Real Jeremiah</h2>
+      <div class="facts-strip">
+        <div class="fact-tile">
+          <span class="fact-num">01</span>
+          <p>I grew up in Kajiado but study in Juja &mdash; two very different worlds, one drive.</p>
+        </div>
+        <div class="fact-tile">
+          <span class="fact-num">02</span>
+          <p>I play handball competitively and use it to build the same teamwork skills I use in group IT projects.</p>
+        </div>
+        <div class="fact-tile">
+          <span class="fact-num">03</span>
+          <p>I read novels to fuel creativity — the same creativity I bring to coding and problem-solving.</p>
+        </div>
+        <div class="fact-tile accent-tile">
+          <span class="fact-num">04</span>
+          <p>My biggest dream is to relocate abroad and build a successful tech career on the international stage.</p>
+        </div>
+        <div class="fact-tile">
+          <span class="fact-num">05</span>
+          <p>I game not just for fun &mdash; I study how games are designed and think about the logic behind them.</p>
+        </div>
+        <div class="fact-tile accent-tile">
+          <span class="fact-num">06</span>
+          <p>&ldquo;I need this internship because it will give me the practical, hands-on skills that a classroom alone cannot provide.&rdquo;</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 <a href="index.html">Nkoisaen Jeremiah</a> &mdash; Built with HTML5 &amp; CSS3</p>
+  </footer>
+
+  <script>
+    const burger = document.getElementById('hamburger');
+    const navMenu = document.getElementById('nav-menu');
+    burger.addEventListener('click', () => navMenu.classList.toggle('open'));
+    navMenu.querySelectorAll('a').forEach(l => l.addEventListener('click', () => navMenu.classList.remove('open')));
+  </script>
+</body>
+</html>
